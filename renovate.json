@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Shared rules: Danielbook/renovate (default.json). No PR check gates the default branch, so every update is a manual merge.",
+  "extends": ["local>Danielbook/renovate"],
+  "packageRules": [
+    {
+      "description": "No required check, so the shared automerge rule does not apply here. Add a PR check and branch protection, then remove this rule.",
+      "matchPackageNames": ["*"],
+      "automerge": false
+    }
+  ]
+}
